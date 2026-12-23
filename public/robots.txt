@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://port-folio-lyart-alpha.vercel.app/sitemap.xml
+Sitemap: https://portfolio-tidiane-diallo.vercel.app/sitemap.xml
