@@ -262,6 +262,6 @@ export const projects = [
         highlights: ["Déploiement continu", "Code organisé et maintenable"],
         screenshots: [],
         githubUrl: `${GITHUB}/PortFolio`,
-        demoUrl: "https://port-folio-lyart-alpha.vercel.app",
+        demoUrl: "https://portfolio-tidiane-diallo.vercel.app",
     },
 ];

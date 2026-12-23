@@ -17,5 +17,5 @@ export const PERSON = {
 export const SITE_CONFIG = {
     title: "Portfolio | Amadou Tidiane Diallo",
     description: "Portfolio d'Amadou Tidiane Diallo, diplômé en informatique et ouvert à tous les métiers des TI : développement, soutien technique, réseaux, sécurité, bases de données.",
-    url: "https://port-folio-lyart-alpha.vercel.app",
+    url: "https://portfolio-tidiane-diallo.vercel.app",
 };
